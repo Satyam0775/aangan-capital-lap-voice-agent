@@ -1,0 +1,50 @@
+SCREENSHOT INDEX - Retell evidence, Aangan Capital
+9 screenshots supplied, 9 included. Files are byte-for-byte copies of the originals; only the copy's file name has an S-number prefix.
+NOTE: The screenshots for TC-04/TC-05 and TC-06/TC-07 are each a single continuous test thread (TC-04 -> TC-05 in screenshot 8; TC-05 -> TC-06 -> TC-07 in screenshots 8-9). They are not fresh sessions.
+
+S01 | TC01_Qualified_Customer/S01_1796994226968_image.png
+     Test case: TC-01 (opening shared by all tests)
+     Shows: Greeting, customer consents to talk, Welcome Node -> Eligibility Questions transition, property-type question.
+     Original file name: 1796994226968_image.png
+
+S02 | TC01_Qualified_Customer/S02_1796994241541_image.png
+     Test case: TC-01
+     Shows: Residential property, sole ownership, original documents available (timestamp 6:33 PM).
+     Original file name: 1796994241541_image.png
+
+S03 | TC01_Qualified_Customer/S03_1796994254183_image.png
+     Test case: TC-01
+     Shows: Loan amount 50 lakh, salaried with salary in bank, property value question (timestamp 6:34 PM). Top agent line is cut off.
+     Original file name: 1796994254183_image.png
+
+S04 | TC01_Qualified_Customer/S04_1796994268502_image.png
+     Test case: TC-01
+     Shows: Market value 80 lakh, tenure question asked twice after the customer repeated the market-value answer, tenure 10 years.
+     Original file name: 1796994268502_image.png
+
+S05 | TC01_Qualified_Customer/S05_1796994276920_image.png
+     Test case: TC-01
+     Shows: Closing message: details complete, senior loan expert will contact the customer.
+     Original file name: 1796994276920_image.png
+
+S06 | TC02_Agricultural_Property/S06_1796994443835_image.png
+     Test case: TC-02
+     Shows: Agricultural property answer and disqualification message.
+     Original file name: 1796994443835_image.png
+
+S07 | TC03_Original_Documents_Unavailable/S07_1796994677972_image.png
+     Test case: TC-03
+     Shows: Original documents not available; agent reply is cut off at the bottom edge of the screenshot.
+     Original file name: 1796994677972_image.png
+
+S08 | TC04_TC05_Cash_Income_and_Balance_Transfer/S08_1796994948826_image.png
+     Test case: TC-04, TC-05
+     Shows: Cash-only income disqualification (top, partly scrolled) followed in the same thread by the balance-transfer request and transfer-specialist reply. Node transition visible.
+     Original file name: 1796994948826_image.png
+
+S09 | TC06_TC07_Callback_and_Not_Interested/S09_1796994996400_image.png
+     Test case: TC-06, TC-07
+     Shows: Busy/callback request and reply, then not-interested message with a Tool called: End Call entry. Current node shown: End Call. Flow canvas visible behind the panel.
+     Original file name: 1796994996400_image.png
+
+Not covered by any supplied screenshot: the TC-06 Callback Customer node; the Qualified Customer / Disqualified Customer node names for TC-01 to TC-03; the opening greeting for TC-02 to TC-07 runs.

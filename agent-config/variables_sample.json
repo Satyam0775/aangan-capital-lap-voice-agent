@@ -1,0 +1,55 @@
+{
+  "_comment": "SYNTHETIC test values only. Do not put real customer names, numbers or data here. Variable names come from the assignment PDF section 4. How Retell injects them is account-specific: verify in the dashboard.",
+  "english_female": {
+    "company_name": "Aangan Capital",
+    "customer_name": "Rohan Mehta",
+    "agent_name": "Priya",
+    "agent_gender": "female",
+    "current_date": "10 December 2026",
+    "current_day": "Thursday",
+    "current_time": "10:30 AM",
+    "additional_context_from_rag": "Aangan Capital offers existing customers a pre-approved Loan Against Property of up to 75,00,000 rupees. Exact interest rates, fees and charges are shared by a senior loan expert on the callback.",
+    "language_to_speak": "English",
+    "conversation_history": "",
+    "customer_utterance": ""
+  },
+  "hindi_female": {
+    "company_name": "Aangan Capital",
+    "customer_name": "Neha Verma",
+    "agent_name": "Priya",
+    "agent_gender": "female",
+    "current_date": "10 December 2026",
+    "current_day": "Thursday",
+    "current_time": "10:30 AM",
+    "additional_context_from_rag": "Aangan Capital offers existing customers a pre-approved Loan Against Property of up to 75,00,000 rupees. Exact interest rates, fees and charges are shared by a senior loan expert on the callback.",
+    "language_to_speak": "Hindi",
+    "conversation_history": "",
+    "customer_utterance": ""
+  },
+  "hindi_male": {
+    "company_name": "Aangan Capital",
+    "customer_name": "Amit Singh",
+    "agent_name": "Arjun",
+    "agent_gender": "male",
+    "current_date": "10 December 2026",
+    "current_day": "Thursday",
+    "current_time": "04:15 PM",
+    "additional_context_from_rag": "Aangan Capital offers existing customers a pre-approved Loan Against Property of up to 75,00,000 rupees. Exact interest rates, fees and charges are shared by a senior loan expert on the callback.",
+    "language_to_speak": "Hindi",
+    "conversation_history": "",
+    "customer_utterance": ""
+  },
+  "english_empty_rag": {
+    "company_name": "Aangan Capital",
+    "customer_name": "Sunita Rao",
+    "agent_name": "Arjun",
+    "agent_gender": "male",
+    "current_date": "10 December 2026",
+    "current_day": "Thursday",
+    "current_time": "06:45 PM",
+    "additional_context_from_rag": "",
+    "language_to_speak": "English",
+    "conversation_history": "",
+    "customer_utterance": ""
+  }
+}

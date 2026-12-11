@@ -1,0 +1,62 @@
+# Retell AI Conversation Flow Agent settings: a CHECKLIST for manual dashboard entry.
+# This file is NOT an import format and is NOT consumed by a Retell API. No Retell API is used in this project.
+# Items marked verify: true were not documented publicly; confirm in the live UI.
+
+platform: "Retell AI"
+agent_type: "Conversation Flow Agent"
+configuration_mode: "manual dashboard configuration"
+
+agent:
+  name: "Aangan Capital LAP Qualifier"
+  status_note: "Manually created by the owner in Retell; inspect the saved flow before testing."
+  languages: [English, Hindi]
+  nodes:
+    - "Welcome Node"
+    - "Eligibility Questions"
+    - "Qualified Customer"
+    - "Disqualified Customer"
+    - "Callback Customer"
+    - "Loan Transfer Specialist"
+    - "End Call"
+  variants:
+    - id: EN
+      language_to_speak: English
+      greeting_source: "prompts/first_messages.md -> English"
+    - id: HI
+      language_to_speak: Hindi
+      greeting_source: "prompts/first_messages.md -> Hindi (match agent_gender)"
+  system_prompt_source: "prompts/system_prompt.md (Retell global prompt; from '## ROLE' to end)"
+  knowledge_base_source: "agent-config/knowledge_base_sample.md"
+  voice:
+    style: "professional, warm, natural Indian accent"
+    gender_must_match: "agent_gender variable"
+  variables:
+    required:
+      - company_name
+      - customer_name
+      - agent_name
+      - agent_gender
+      - current_date
+      - current_day
+      - current_time
+      - additional_context_from_rag
+      - language_to_speak
+      - conversation_history
+      - customer_utterance
+    placeholder_style: "{{name}}"
+    verify: true
+  behaviour:
+    barge_in: enabled
+    max_call_minutes: 10
+    silence_reprompt_seconds: 7
+    end_after_reprompts: 2
+    recording: on
+    end_call_function: {configured: false, verify: true}
+budget:
+  rupees: 0
+  recharge: never
+  upgrade: never
+manual_test_constraints:
+  use_only_synthetic_or_self_consented_testers: true
+  no_paid_operations: true
+  assignment_planning_cap: "25 priority-1 attempts; verify Retell account limits before testing"

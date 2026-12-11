@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.env
+# Keep the template safe to commit; ignore local secret variants.
+.env.*
+!.env.example
+# Real call recordings/transcripts are added deliberately by the tester; do not commit credentials or real customer data.
+recordings/audio/*
+recordings/transcripts/*
+!recordings/audio/README.txt
+!recordings/transcripts/README.txt
+*.log
+*.key
+*.pem
+*.p12
+*.secret
+*.token
+*credentials*
+.DS_Store

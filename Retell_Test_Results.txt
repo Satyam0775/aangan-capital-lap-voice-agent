@@ -1,0 +1,20 @@
+RETELL TEST RESULTS - AANGAN CAPITAL LOAN AGAINST PROPERTY AGENT
+Compiled 2026-12-11 from the tester's results and the 9 supplied screenshots.
+All seven results below are as reported by the tester. "Evidence" states what the supplied screenshots actually show.
+
+ID     Scenario                       Result  Observed routing / outcome                                  Evidence
+TC-01  Qualified customer             PASS    All 7 eligibility questions; senior loan expert follow-up   S01-S05, 1 agent turn truncated
+TC-02  Agricultural property          PASS    Disqualified; agricultural not eligible                     S06, full from consent turn
+TC-03  Original documents unavailable PASS    Disqualified; original documents mandatory                  S07, final agent turn truncated
+TC-04  Cash-only income               PASS    Disqualified; income must reach bank account                S08, customer line partly cut off
+TC-05  Existing loan / balance xfer   PASS    Routed to Loan Transfer Specialist                          S08, node name not expanded
+TC-06  Busy / callback                PASS    Callback Customer node (tester report)                      S09 shows callback reply but NOT the Callback Customer node
+TC-07  Not interested                 PASS    End Call tool triggered                                     S09, Tool called: End Call visible
+
+Totals: 7 of 7 reported PASS.
+
+Observations
+- TC-01: one question was repeated once. In S04 the tenure question appears twice after the customer's market-value answer was sent twice.
+- TC-04 to TC-07 screenshots are continuous threads (TC-04 -> TC-05 -> TC-06 -> TC-07), not separate sessions.
+- TC-06: agent wording in the brief differs from the screenshot, and the Callback Customer node is not visible in any supplied screenshot.
+- TC-01 to TC-03: the supplied screenshots show the node selector still on "Eligibility Questions." at the end of the exchange; Qualified / Disqualified node names are not visible there.

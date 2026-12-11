@@ -1,0 +1,4 @@
+# Runtime code uses only the Python standard library.
+# Test and configuration-validation dependencies:
+pytest>=8.0
+PyYAML>=6.0
